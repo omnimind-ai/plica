@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="397" viewBox="0 0 1000 397" role="img"><title>MAGI-2   /   Time per clip</title><desc>Each row uses its own baseline. Shorter bars mean less time. Playback: 65 frames at 12.5 fps.</desc>
+<rect x="0" y="0" width="1000" height="397" rx="18" fill="#F3F7FB"/>
+<text x="32" y="46" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="700" fill="#142A3F" text-anchor="start">MAGI-2   /   Time per clip</text>
+<text x="32" y="76" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#4D647A" text-anchor="start">Each row uses its own baseline. Shorter bars mean less time. Playback: 65 frames at 12.5 fps.</text>
+<rect x="20" y="98" width="960" height="88" rx="10" fill="#FFFFFF"/>
+<text x="35" y="135" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#142A3F" text-anchor="start">DGX Spark × 1</text>
+<text x="35" y="160" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#4D647A" text-anchor="start">Generation only</text>
+<rect x="235" y="111" width="498" height="14" rx="4" fill="#EFF3F7"/>
+<rect x="235" y="111" width="498.0" height="14" rx="4" fill="#4D647A"/>
+<text x="755" y="124" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="600" fill="#4D647A" text-anchor="start">Baseline     4,748 s</text>
+<rect x="235" y="135" width="498" height="14" rx="4" fill="#EFF3F7"/>
+<rect x="235" y="135" width="89.99" height="14" rx="4" fill="#345AB4"/>
+<text x="755" y="148" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="600" fill="#345AB4" text-anchor="start">BF16     858 s</text>
+<rect x="235" y="159" width="498" height="14" rx="4" fill="#EFF3F7"/>
+<rect x="235" y="159" width="67.23" height="14" rx="4" fill="#007E72"/>
+<text x="755" y="172" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="600" fill="#007E72" text-anchor="start">FP8     641 s</text>
+<rect x="20" y="196" width="960" height="88" rx="10" fill="#FFFFFF"/>
+<text x="35" y="233" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#142A3F" text-anchor="start">DGX Spark × 2</text>
+<text x="35" y="258" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#4D647A" text-anchor="start">Generation only</text>
+<rect x="235" y="209" width="498" height="14" rx="4" fill="#EFF3F7"/>
+<rect x="235" y="209" width="498.0" height="14" rx="4" fill="#4D647A"/>
+<text x="755" y="222" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="600" fill="#4D647A" text-anchor="start">Baseline     549.6 s</text>
+<rect x="235" y="233" width="498" height="14" rx="4" fill="#EFF3F7"/>
+<rect x="235" y="233" width="433.85" height="14" rx="4" fill="#345AB4"/>
+<text x="755" y="246" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="600" fill="#345AB4" text-anchor="start">BF16     478.8 s</text>
+<rect x="235" y="257" width="498" height="14" rx="4" fill="#EFF3F7"/>
+<rect x="235" y="257" width="318.05" height="14" rx="4" fill="#007E72"/>
+<text x="755" y="270" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="600" fill="#007E72" text-anchor="start">FP8     350–352 s</text>
+<rect x="20" y="294" width="960" height="88" rx="10" fill="#FFFFFF"/>
+<text x="35" y="331" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#142A3F" text-anchor="start">Jetson AGX Thor</text>
+<text x="35" y="356" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#4D647A" text-anchor="start">Cold start to MP4</text>
+<rect x="235" y="307" width="498" height="14" rx="4" fill="#EFF3F7"/>
+<rect x="235" y="307" width="498.0" height="14" rx="4" fill="#4D647A"/>
+<text x="755" y="320" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="600" fill="#4D647A" text-anchor="start">Baseline     3,039.77 s</text>
+<rect x="235" y="331" width="498" height="14" rx="4" fill="#EFF3F7"/>
+<rect x="235" y="331" width="129.29" height="14" rx="4" fill="#345AB4"/>
+<text x="755" y="344" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="600" fill="#345AB4" text-anchor="start">BF16     789.17 s</text>
+<rect x="235" y="355" width="498" height="14" rx="4" fill="#EFF3F7"/>
+<rect x="235" y="355" width="82.49" height="14" rx="4" fill="#007E72"/>
+<text x="755" y="368" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="600" fill="#007E72" text-anchor="start">TeaCache     503.53 s</text>
+</svg>

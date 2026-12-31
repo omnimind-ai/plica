@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="236" viewBox="0 0 1080 236" role="img" aria-labelledby="title desc">
+  <title id="title">Plica · MAGI-2 video inference</title>
+  <desc id="desc">Folded frames in mint and blue. MAGI-2 482B in NVFP4 on DGX Spark and Jetson AGX Thor.</desc>
+  <rect width="1080" height="236" rx="18" fill="#0c2035"/>
+  <text x="50" y="51" fill="#84ead6" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="17" letter-spacing="2.6">MAGI-2  /  482B  /  NVFP4</text>
+  <text x="43" y="146" fill="#f8fcff" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="98" letter-spacing="-5">Plica</text>
+  <text x="50" y="195" fill="#d1def0" font-family="DejaVu Sans, sans-serif" font-size="24">DGX Spark  ·  Jetson AGX Thor</text>
+  <polygon fill="#193954" points="482,201 584,83 674,83 572,201"/>
+  <polygon fill="#25486b" points="540,201 654,63 744,63 630,201"/>
+  <polygon fill="#2c5988" points="598,201 724,43 814,43 688,201"/>
+  <polygon fill="#699bfd" points="649,201 777,35 870,35 742,201"/>
+  <polygon fill="#3463ae" points="777,35 870,35 943,201 850,201"/>
+  <polygon fill="#43c3bb" points="733,201 824,201 951,35 860,35"/>
+  <polygon fill="#98f0d7" points="860,35 951,35 1024,201 933,201"/>
+  <polyline points="649,201 777,35 870,35" stroke="#a6c8ff" stroke-width="1.6" fill="none"/>
+  <polyline points="733,201 860,35 951,35 1024,201" stroke="#cbffed" stroke-width="1.6" fill="none"/>
+</svg>

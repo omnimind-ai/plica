@@ -1,0 +1,15 @@
+diffusers==0.38.0
+einops>=0.8.0
+imageio[ffmpeg]==2.37.3
+numpy>=1.26.0
+openai>=2.0.0
+Pillow>=10.0.0
+pydantic==2.12.2
+safetensors>=0.4.0
+soundfile>=0.12.1
+torch>=2.8.0
+torchvision>=0.23.0
+transformers==5.17.0
+
+triton>=3.6
+huggingface-hub>=1.0
